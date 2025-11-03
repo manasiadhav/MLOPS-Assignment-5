@@ -1,0 +1,8 @@
+# Ignore common noise inside DVC-tracked dirs
+.ipynb_checkpoints/
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
