@@ -1,52 +1,51 @@
-# OS / IDE
-.DS_Store
-Thumbs.db
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Editors/IDE
 .vscode/
 .idea/
 *.code-workspace
 
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-.eggs/
-.dist-info/
-.build/
-build/
-dist/
+# Testing/Coverage
 .pytest_cache/
-.coverage
+.coverage*
 htmlcov/
-.venv/
-venv/
-ENV/
-.env
-.env.*
+.tox/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Logs
-*.log
-logs/
+# OS
+.DS_Store
+Thumbs.db
 
-# DVC internals
+# DVC
 .dvc/cache/
 .dvc/tmp/
 
-# Project data and artifacts (tracked via DVC or regenerated)
-energy_consumption_prediction/data/raw/
-energy_consumption_prediction/data/processed/
-energy_consumption_prediction/models/
-
-# Secrets
-energy_consumption_prediction/my_base64_key.txt
-
-# Misc
-*.bak
+# Logs & temp
+logs/
+*.log
 *.tmp
-*.swp
 
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Node (if present)
+node_modules/
+
+# Data (tracked via DVC)
+data/
